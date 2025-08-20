@@ -1,0 +1,5 @@
+{
+  "name": "AI Brochure & Flyer Creator",
+  "description": "An AI-powered application to generate professional business brochures and flyers from a simple text prompt. The application creates content, generates relevant images, and outputs a print-ready PDF.",
+  "requestFramePermissions": []
+}
